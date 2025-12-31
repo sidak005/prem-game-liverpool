@@ -1,0 +1,50 @@
+Date,Time,Comp,Round,Day,Venue,Result,GF,GA,Opponent,xG,xGA,Poss,Attendance,Captain,Formation,Opp Formation,Referee,Match Report,Notes,Team,Season
+2024-08-10,12:30,Championship,Matchweek 1,Sat,Home,D,3,3,Portsmouth,3.3,0.9,68.0,36432,Ethan Ampadu,4-2-3-1,4-2-3-1,Oliver Langford,Match Report,,Leeds,2024-2025
+2024-08-14,20:00,EFL Cup,First round,Wed,Home,L,0,3,Middlesbrough,,,59.0,35150,Ethan Ampadu,4-2-3-1,4-2-3-1,,Match Report,,Leeds,2024-2025
+2024-08-17,12:30,Championship,Matchweek 2,Sat,Away,D,0,0,West Brom,0.7,0.7,41.0,25329,Ethan Ampadu,4-2-3-1,4-2-3-1,Samuel Allison,Match Report,,Leeds,2024-2025
+2024-08-23,20:00,Championship,Matchweek 3,Fri,Away,W,2,0,Sheffield Weds,1.2,0.4,69.0,28800,Ethan Ampadu,4-2-3-1,4-2-3-1,Simon Hooper,Match Report,,Leeds,2024-2025
+2024-08-31,15:00,Championship,Matchweek 4,Sat,Home,W,2,0,Hull City,1.5,0.5,55.0,36517,Ethan Ampadu,4-2-3-1,4-1-4-1,Gavin Ward,Match Report,,Leeds,2024-2025
+2024-09-14,12:30,Championship,Matchweek 5,Sat,Home,L,0,1,Burnley,1.2,0.6,71.0,36405,Ethan Ampadu,4-2-3-1,4-2-3-1,James Bell,Match Report,,Leeds,2024-2025
+2024-09-21,15:00,Championship,Matchweek 6,Sat,Away,W,2,0,Cardiff City,2.9,0.1,79.0,23207,Ethan Ampadu,4-2-3-1,5-4-1,Joshua Smith,Match Report,,Leeds,2024-2025
+2024-09-28,15:00,Championship,Matchweek 7,Sat,Home,W,3,0,Coventry City,1.7,0.4,49.0,36625,Ethan Ampadu,4-2-3-1,4-2-3-1,Gavin Ward,Match Report,,Leeds,2024-2025
+2024-10-01,19:45,Championship,Matchweek 8,Tue,Away,D,1,1,Norwich City,0.9,1.4,54.0,26261,Pascal Struijk,4-2-3-1,4-2-3-1,Stephen Martin,Match Report,,Leeds,2024-2025
+2024-10-04,20:00,Championship,Matchweek 9,Fri,Away,D,2,2,Sunderland,2.3,1.6,51.0,41769,Pascal Struijk,4-2-3-1,4-3-3,Tim Robinson,Match Report,,Leeds,2024-2025
+2024-10-18,20:00,Championship,Matchweek 10,Fri,Home,W,2,0,Sheffield Utd,1.2,0.2,55.0,36695,Pascal Struijk,4-2-3-1,3-1-4-2,Lewis Smith,Match Report,,Leeds,2024-2025
+2024-10-22,19:45,Championship,Matchweek 11,Tue,Home,W,2,1,Watford,1.8,0.7,53.0,34968,Pascal Struijk,4-2-3-1,3-5-2,Anthony Backhouse,Match Report,,Leeds,2024-2025
+2024-10-26,12:30,Championship,Matchweek 12,Sat,Away,D,0,0,Bristol City,1.4,0.1,67.0,25283,Pascal Struijk,4-2-3-1,3-4-3,James Linington,Match Report,,Leeds,2024-2025
+2024-11-02,15:00,Championship,Matchweek 13,Sat,Home,W,3,0,Plymouth Argyle,1.8,0.0,77.0,36066,Pascal Struijk,4-2-3-1,4-5-1,David Webb,Match Report,,Leeds,2024-2025
+2024-11-06,19:45,Championship,Matchweek 14,Wed,Away,L,0,1,Millwall,0.7,0.2,75.0,16693,Pascal Struijk,4-2-3-1,4-2-3-1,Leigh Doughty,Match Report,,Leeds,2024-2025
+2024-11-09,15:00,Championship,Matchweek 15,Sat,Home,W,2,0,QPR,2.1,0.3,69.0,36011,Pascal Struijk,4-2-3-1,3-4-3,Matt Donohue,Match Report,,Leeds,2024-2025
+2024-11-24,15:00,Championship,Matchweek 16,Sun,Away,W,4,3,Swansea City,2.2,1.3,44.0,17125,Pascal Struijk,4-2-3-1,4-3-3,Dean Whitestone,Match Report,,Leeds,2024-2025
+2024-11-27,19:45,Championship,Matchweek 17,Wed,Home,W,3,0,Luton Town,2.1,0.9,76.0,35340,Pascal Struijk,4-2-3-1,3-5-2,Samuel Allison,Match Report,,Leeds,2024-2025
+2024-11-30,13:30,Championship,Matchweek 18,Sat,Away,L,0,1,Blackburn,1.4,2.2,71.0,21942,Pascal Struijk,4-2-3-1,4-2-3-1,Lewis Smith,Match Report,,Leeds,2024-2025
+2024-12-07,12:30,Championship,Matchweek 19,Sat,Home,W,2,0,Derby County,1.2,0.2,63.0,36468,Pascal Struijk,4-2-3-1,5-4-1,Matt Donohue,Match Report,,Leeds,2024-2025
+2024-12-10,20:00,Championship,Matchweek 20,Tue,Home,W,3,1,Middlesbrough,2.0,0.5,50.0,36422,Pascal Struijk,4-2-3-1,4-2-3-1,Ben Toner,Match Report,,Leeds,2024-2025
+2024-12-14,12:30,Championship,Matchweek 21,Sat,Away,D,1,1,Preston,2.2,0.6,65.0,19508,Pascal Struijk,4-2-3-1,4-2-3-1,John Busby,Match Report,,Leeds,2024-2025
+2024-12-21,15:00,Championship,Matchweek 22,Sat,Home,W,4,0,Oxford United,2.9,0.9,68.0,36646,Ethan Ampadu,4-2-3-1,4-5-1,James Bell,Match Report,,Leeds,2024-2025
+2024-12-26,20:00,Championship,Matchweek 23,Thu,Away,W,2,0,Stoke City,2.2,0.3,75.0,24738,Ethan Ampadu,4-2-3-1,5-4-1,Stephen Martin,Match Report,,Leeds,2024-2025
+2024-12-29,17:45,Championship,Matchweek 24,Sun,Away,W,1,0,Derby County,2.6,0.3,61.0,32240,Ethan Ampadu,4-2-3-1,4-2-3-1,Andrew Davies,Match Report,,Leeds,2024-2025
+2025-01-01,15:00,Championship,Matchweek 25,Wed,Home,D,1,1,Blackburn,1.2,0.5,70.0,36645,Pascal Struijk,4-2-3-1,4-2-3-1,Oliver Langford,Match Report,,Leeds,2024-2025
+2025-01-04,15:00,Championship,Matchweek 26,Sat,Away,D,3,3,Hull City,1.8,2.3,59.0,24463,Ethan Ampadu,4-2-3-1,4-2-3-1,Anthony Backhouse,Match Report,,Leeds,2024-2025
+2025-01-11,17:45,FA Cup,Third round proper,Sat,Home,W,1,0,Harrogate,,,,35584,Ethan Ampadu,4-2-3-1,4-4-2,James Bell,Match Report,,Leeds,2024-2025
+2025-01-19,12:00,Championship,Matchweek 27,Sun,Home,W,3,0,Sheffield Weds,1.9,0.4,60.0,36685,Ethan Ampadu,4-2-3-1,4-2-3-1,David Webb,Match Report,,Leeds,2024-2025
+2025-01-22,19:45,Championship,Matchweek 28,Wed,Home,W,2,0,Norwich City,1.3,0.1,52.0,35157,Ethan Ampadu,4-2-3-1,4-3-3,Matt Donohue,Match Report,,Leeds,2024-2025
+2025-01-27,20:00,Championship,Matchweek 29,Mon,Away,D,0,0,Burnley,0.4,0.2,56.0,21329,Ethan Ampadu,4-2-3-1,4-4-2,Joshua Smith,Match Report,,Leeds,2024-2025
+2025-02-01,15:00,Championship,Matchweek 30,Sat,Home,W,7,0,Cardiff City,5.7,0.1,57.0,35810,Ethan Ampadu,4-2-3-1,4-2-3-1,Michael Salisbury,Match Report,,Leeds,2024-2025
+2025-02-05,19:45,Championship,Matchweek 31,Wed,Away,W,2,0,Coventry City,3.6,0.5,54.0,28008,Ethan Ampadu,4-2-3-1,3-5-2,Dean Whitestone,Match Report,,Leeds,2024-2025
+2025-02-08,12:15,FA Cup,Fourth round proper,Sat,Home,L,0,2,Millwall,,,65.0,34923,Ethan Ampadu,4-2-3-1,4-2-3-1,Gavin Ward,Match Report,,Leeds,2024-2025
+2025-02-11,19:45,Championship,Matchweek 32,Tue,Away,W,4,0,Watford,2.0,0.5,40.0,19582,Ethan Ampadu,4-2-3-1,4-2-3-1,Oliver Langford,Match Report,,Leeds,2024-2025
+2025-02-17,20:00,Championship,Matchweek 33,Mon,Home,W,2,1,Sunderland,2.0,0.5,66.0,36804,Ethan Ampadu,4-2-3-1,4-2-3-1,Stuart Attwell,Match Report,,Leeds,2024-2025
+2025-02-24,20:00,Championship,Matchweek 34,Mon,Away,W,3,1,Sheffield Utd,1.4,1.0,58.0,29702,Pascal Struijk,4-2-3-1,4-2-3-1,David Webb,Match Report,,Leeds,2024-2025
+2025-03-01,12:30,Championship,Matchweek 35,Sat,Home,D,1,1,West Brom,1.2,0.7,54.0,36705,Pascal Struijk,4-2-3-1,4-2-3-1,Farai Hallam,Match Report,,Leeds,2024-2025
+2025-03-09,12:00,Championship,Matchweek 36,Sun,Away,L,0,1,Portsmouth,2.3,0.7,57.0,20314,Pascal Struijk,4-2-3-1,4-2-3-1,Robert Jones,Match Report,,Leeds,2024-2025
+2025-03-12,19:45,Championship,Matchweek 37,Wed,Home,W,2,0,Millwall,0.9,0.2,61.0,34401,Pascal Struijk,4-2-3-1,4-2-3-1,Dean Whitestone,Match Report,,Leeds,2024-2025
+2025-03-15,12:30,Championship,Matchweek 38,Sat,Away,D,2,2,QPR,1.4,0.8,65.0,17457,Pascal Struijk,4-2-3-1,4-2-3-1,Tim Robinson,Match Report,,Leeds,2024-2025
+2025-03-29,15:00,Championship,Matchweek 39,Sat,Home,D,2,2,Swansea City,1.4,1.6,55.0,35574,Ethan Ampadu,4-2-3-1,4-4-2,Ben Toner,Match Report,,Leeds,2024-2025
+2025-04-05,12:30,Championship,Matchweek 40,Sat,Away,D,1,1,Luton Town,1.5,0.9,64.0,11867,Ethan Ampadu,4-2-3-1,3-5-2,Thomas Bramall,Match Report,,Leeds,2024-2025
+2025-04-08,20:00,Championship,Matchweek 41,Tue,Away,W,1,0,Middlesbrough,1.0,1.3,47.0,28729,Ethan Ampadu,4-2-3-1,4-4-1-1,Andrew Kitchen,Match Report,,Leeds,2024-2025
+2025-04-12,12:30,Championship,Matchweek 42,Sat,Home,W,2,1,Preston,3.2,0.3,58.0,35747,Ethan Ampadu,4-2-3-1,3-1-4-2,John Busby,Match Report,,Leeds,2024-2025
+2025-04-18,20:00,Championship,Matchweek 43,Fri,Away,W,1,0,Oxford United,1.8,0.4,66.0,11537,Ethan Ampadu,4-2-3-1,4-2-3-1,Dean Whitestone,Match Report,,Leeds,2024-2025
+2025-04-21,15:00,Championship,Matchweek 44,Mon,Home,W,6,0,Stoke City,3.3,0.4,67.0,36640,Ethan Ampadu,4-2-3-1,4-2-3-1,Darren Bond,Match Report,,Leeds,2024-2025
+2025-04-28,20:00,Championship,Matchweek 45,Mon,Home,W,4,0,Bristol City,3.6,0.1,74.0,36310,Ethan Ampadu,4-2-3-1,3-4-3,James Bell,Match Report,,Leeds,2024-2025
+2025-05-03,12:30,Championship,Matchweek 46,Sat,Away,W,2,1,Plymouth Argyle,2.9,0.4,76.0,16758,Ethan Ampadu,4-2-3-1,3-4-3,Jeremy Simpson,Match Report,,Leeds,2024-2025
